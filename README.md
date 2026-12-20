@@ -59,4 +59,4 @@ Output: `dist\MMarkerExport.exe` (see `m_marker_export.spec`). Resolve and ffmpe
 
 ## License
 
-MIT unless stated otherwise.
+Unless stated otherwise, this project's own code is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
